@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Para Mi Angeli 💌</title>
+    <meta
+      name="claude:search"
+      content="Página romántica interactiva de sorpresa para una novia llamada Angeli. Incluye una galería de fotos, canciones, corazones con mensajes escondidos y una pregunta especial al final con un botón «No» que se escapa. Diseño suave en rosa y crema, similar a una carta de amor digital."
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <section id="hero">
+      <button class="big env" id="env" type="button" aria-label="Abrir sobre">
+        💌
+      </button>
+      <p class="hint" id="hint">👆 Mi Amor toca el sobre para empezar</p>
+      <p class="sub">Esto lo hice solo para ti…</p>
+      <h1>Angeli</h1>
+      <p>Desliza con calma. Hay sorpresas escondidas por todas partes.</p>
+      <button
+        class="btn"
+        onclick="document.getElementById('fotos').scrollIntoView()"
+      >
+        Empezar ✨
+      </button>
+      <nav class="menu" aria-label="Menú">
+        <button type="button" data-go="fotos">📸 Nuestros momentos</button>
+        <button type="button" data-go="canciones">🎶 Nuestras canciones</button>
+        <button type="button" data-go="juego">🧩 Un pequeño reto</button>
+        <button type="button" data-go="carta">
+          💌 Una carta para ti, mi amor
+        </button>
+        <button type="button" data-go="secretos">💗 Mensajes escondidos</button>
+        <button type="button" data-go="question">
+          🌹 Mi amor, tengo una pregunta
+        </button>
+        <button type="button" data-go="meta">🎯 Nuestra meta</button>
+      </nav>
+    </section>
+
+    <section id="fotos">
+      <h2>Nuestros momentos 📸</h2>
+      <p class="sub">Cada foto guarda un pedacito de nuestra historia</p>
+      <div class="gallery" id="gallery"></div>
+    </section>
+
+    <section id="canciones">
+      <h2>Nuestras canciones 🎶</h2>
+      <p class="sub">Toca una canción para escucharla sin salir de aquí</p>
+      <div class="songs" id="songs"></div>
+    </section>
+
+    <section id="juego">
+      <h2>Un pequeño reto mi amor 🧩</h2>
+      <p class="sub">
+        Arma el rompecabezas mientras suenan nuestras canciones 🎶<br />Arrastra
+        una pieza sobre otra para cambiarlas de lugar (o toca una y luego la
+        otra)
+      </p>
+      <div class="pz"><div class="board" id="board"></div></div>
+      <div class="pzbar">
+        <button class="btn" id="pzshuffle" type="button">🔀 Mezclar</button>
+        <button class="btn alt" id="pzpeek" type="button">👀 Ver foto</button>
+      </div>
+      <div id="pzmsg">¿Podrás descubrir la foto?</div>
+    </section>
+
+    <section id="carta">
+      <h2>Una carta para ti mi Amor💌</h2>
+      <p class="sub">Léela con calma, mientras suenan nuestras canciones 🎶</p>
+      <div class="letter">
+        <p class="to">Mi amor,</p>
+        <p>
+          Llegaste a mi vida de una manera que no planeé y, sin darme cuenta, te
+          volviste parte de todo lo que soy. No sé en qué momento exacto pasó,
+          solo sé que hoy mi corazón está contigo y que no te cambiaría por nada
+          ni por nadie.
+        </p>
+        <p>
+          Me encanta esa mezcla tan nuestra: la tranquilidad que me da tenerte
+          cerca y, al mismo tiempo, esa química que me desarma con solo escuchar
+          tu voz o ver tu sonrisa. Contigo hasta los planes más simples se
+          sienten especiales. A veces me dan ganas de apagar el teléfono, dejar
+          atrás la rutina y escaparnos a cualquier lugar, sin mapa y sin prisa,
+          solo tú y yo comprando cualquier cosa por ahí, cuidándonos como
+          siempre y disfrutando el momento como si el resto del mundo no
+          existiera.
+        </p>
+        <p>
+          Te quiero así, tal como eres: con tus luces, tus días difíciles, tus
+          errores y tus defectos. Nada de eso resta; al contrario, hace que lo
+          nuestro sea verdadero. Eres el regalo más lindo que me ha dado la vida
+          y no cambiaría ni uno solo de los momentos que hemos vivido.
+        </p>
+        <p>
+          Si algún día quieres huir de todo, ya sabes que voy detrás. Te amo
+          hoy, mañana y por siempre.
+        </p>
+        <p class="sign">Con todo mi amor ♥</p>
+      </div>
+    </section>
+
+    <section id="secretos">
+      <h2>Mensajes escondidos 💗</h2>
+      <p class="sub">Toca los corazones para descubrirlos</p>
+      <div class="field" id="field"></div>
+      <div id="msg">Encuentra los 5 corazones…</div>
+      <div id="count"></div>
+    </section>
+
+    <section id="question">
+      <div id="ask">
+        <div class="big">🌹</div>
+        <h2 style="font-size: 2rem">Mi Amor, tengo una pregunta…</h2>
+        <p id="qtext" style="font-size: 1.4rem">
+          ¿Quieres seguir escribiendo nuestra historia conmigo, para siempre?
+        </p>
+        <div class="answers">
+          <button class="btn" id="yes">Sí 💖</button>
+          <button class="btn" id="no">No</button>
+        </div>
+      </div>
+      <div id="final">
+        <div class="big">🥰</div>
+        <h2 style="font-size: 2.2rem">¡Lo sabía!</h2>
+        <p style="font-size: 1.3rem">
+          Eres lo mejor que me ha pasado, Mi Amor.<br />Te amo hoy, mañana y
+          siempre. 💍✨
+        </p>
+        <h2 style="margin-top: 40px">Nuestro álbum de 12 meses 📖</h2>
+        <p class="sub">Doce meses, doce recuerdos, y los que vienen…</p>
+        <div class="gallery" id="album"></div>
+      </div>
+    </section>
+    <section id="meta">
+      <div class="goal">
+        <h2>🎯 Nuestra meta</h2>
+        <p>
+          Mi Amor, te hago una promesa: cada mes vamos a guardar una foto juntos,
+          y cuando completemos las 12, te llevaré de viaje a un lugar muy
+          bonito, solo tú y yo. Prometido de corazón. ✈️💖
+        </p>
+        <div class="bar"><i id="barfill"></i></div>
+        <div id="goalcount">0 de 12 fotos</div>
+        <div id="trip"></div>
+      </div>
+    </section>
+    <footer>Hecho con todo mi amor, para ti mi Angeli ♥</footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
